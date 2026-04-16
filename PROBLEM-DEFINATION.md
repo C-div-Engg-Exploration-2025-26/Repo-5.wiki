@@ -1,2 +1,2 @@
 ![alt](url)
-<img width="1192" height="683" alt="Screenshot 2026-04-16 191041" src="https://github.com/user-attachments/assets/8ecabc8f-f2db-431f-be11-25612c907fdc" />
+<img width="1192" height="439" alt="Screenshot 2026-04-16 191041" src="https://github.com/user-attachments/assets/ad264129-1932-4d27-aff2-b971e6f4abcb" />
